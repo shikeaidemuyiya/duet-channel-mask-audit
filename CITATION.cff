@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the archived release (see the DOI badge in README.md)."
+type: software
+title: "Audit artifact: Neither Dual nor Clustering - the channel mask in multivariate forecasting is a 1-NN-dominated graph with a density knob"
+abstract: >-
+  Probe scripts, frozen measurement files, read-out tables and the vendored DUET source tree
+  behind the manuscript. Every table in the paper is mapped to the script that produced it and
+  to the frozen file it was read from (table_index.md).
+authors:
+  - family-names: Wei
+    given-names: Peng
+    email: weipeng@hrbiit.edu.cn
+    affiliation: "Harbin Institute of Information Technology, Harbin 150025, China"
+  - family-names: Jiang
+    given-names: Hao
+    affiliation: "Harbin Institute of Information Technology, Harbin 150025, China"
+  - family-names: Li
+    given-names: Jiaqi
+    affiliation: "Harbin Institute of Information Technology, Harbin 150025, China"
+  - family-names: Gao
+    given-names: Yunjie
+    affiliation: "Harbin Institute of Information Technology, Harbin 150025, China"
+  - family-names: Huang
+    given-names: Shiqi
+    affiliation: "Harbin Institute of Information Technology, Harbin 150025, China"
+  - family-names: Wang
+    given-names: He
+    affiliation: "Harbin Institute of Information Technology, Harbin 150025, China"
+version: "1.0.0"
+date-released: "2026-12-07"
+license: MIT
+keywords:
+  - time series forecasting
+  - channel masking
+  - dual clustering
+  - reproducibility
+  - protocol audit
+  - negative result

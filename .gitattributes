@@ -1,0 +1,10 @@
+# Byte-for-byte fidelity.
+#
+# SHA256SUMS.txt is only meaningful if a clone holds exactly the bytes that were
+# hashed.  Git's default core.autocrlf=true on Windows rewrites every LF line
+# ending to CRLF on checkout, which would invalidate every hash in this package.
+# `-text` disables all end-of-line and encoding conversion, so a clone is
+# byte-identical to the archive.
+#
+# Verify after cloning:  sha256sum -c SHA256SUMS.txt
+* -text

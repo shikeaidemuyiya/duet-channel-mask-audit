@@ -1,0 +1,23 @@
+{
+  "title": "Audit artifact: Neither Dual nor Clustering — the channel mask in multivariate forecasting is a 1-NN-dominated graph with a density knob",
+  "upload_type": "software",
+  "description": "Probe scripts, frozen measurement files, read-out tables and the vendored DUET source tree behind the manuscript. Every table in the paper is mapped to the script that produced it and to the frozen file it was read from (table_index.md). Includes VERSIONS.md (upstream commit, per-file SHA-256, environment), config_ledger.md (hyper-parameters actually run) and SHA256SUMS.txt.",
+  "creators": [
+    {"name": "Wei, Peng"},
+    {"name": "Jiang, Hao"},
+    {"name": "Li, Jiaqi"},
+    {"name": "Gao, Yunjie"},
+    {"name": "Huang, Shiqi"},
+    {"name": "Wang, He"}
+  ],
+  "license": "MIT",
+  "keywords": [
+    "time series forecasting",
+    "channel masking",
+    "dual clustering",
+    "reproducibility",
+    "protocol audit",
+    "negative result"
+  ],
+  "access_right": "open"
+}
