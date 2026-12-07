@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this artifact, please cite the archived release (see the DOI badge in README.md)."
+message: "If you use this artifact, please cite the archived release at doi:10.5281/zenodo.24920973"
 type: software
 title: "Audit artifact: Neither Dual nor Clustering - the channel mask in multivariate forecasting is a 1-NN-dominated graph with a density knob"
 abstract: >-
@@ -26,9 +26,9 @@ authors:
   - family-names: Wang
     given-names: He
     affiliation: "Harbin Institute of Information Technology, Harbin 150025, China"
-version: "1.0.0"
 date-released: "2026-12-07"
 license: MIT
+doi: 10.5281/zenodo.24920973
 keywords:
   - time series forecasting
   - channel masking
