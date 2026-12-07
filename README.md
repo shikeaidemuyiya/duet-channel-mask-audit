@@ -16,13 +16,13 @@ hand.
 | `code/coblock/vendor/` | The nine DUET source files the audit ran against, byte-identical to the audited copy, plus `PROVENANCE.md` (upstream commit, date, and the two-line read hook that was added) |
 | `code/experiments/` | 62 probe, analysis and figure scripts |
 | `results/raw/` | Frozen measurement files (`*.json`) as written by the scripts, plus the three probe reports that are themselves results (`shape_trace.md`, `fig2_identity.md`, `bib_verification.md`) |
-| `results/tables/` | The 61 read-out tables quoted in the manuscript and the supplement, in Markdown |
+| `results/tables/` | The 62 read-out tables quoted in the manuscript and the supplement, in Markdown |
 | `figures/` | The five manuscript figures, as rendered PNGs plus the vector PDFs used in the build |
 | `table_index.md` | Table number → script → frozen result file, for all 35 tables in the paper |
 | `config_ledger.md` | The hyper-parameter ledger: what was actually run, per arm |
 | `VERSIONS.md` | Python/torch versions, upstream commit, per-file SHA-256, dataset versions |
 | `DATA.md` | Where each dataset comes from and what was done to it |
-| `SHA256SUMS.txt` | Hash of every file in this package |
+| `SHA256SUMS.txt` | SHA-256 of each of the 178 files listed, LF byte-exact (this file excluded) |
 
 ## Environment
 
@@ -75,6 +75,7 @@ original licence; they are included only so that the audited copy is checkable.
 
 ## Citation
 
-If you use the instrument, please cite the manuscript. A DOI for this package will be added
-here once it is deposited; until then, cite the manuscript and the commit recorded in
-`VERSIONS.md`.
+If you use the instrument, please cite the manuscript and this package, archived at Zenodo
+under DOI **10.5281/zenodo.24920973** and mirrored at
+`github.com/shikeaidemuyiya/duet-channel-mask-audit`. That DOI is the concept DOI: it always
+resolves to the latest version, so it stays valid if the artifact is revised.

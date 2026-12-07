@@ -75,15 +75,15 @@ duet 在 ETTh1 上从 0.37150 变成 0.37201、ETTh2 上从 0.33042 变成 0.326
 | 内容 | 说明 |
 |---|---|
 | `code/coblock/vendor/` | 9 个被审计的 DUET 源文件 + `PROVENANCE.md`（含 commit） |
-| `code/experiments/` | 61 个探针/分析/绘图脚本 |
+| `code/experiments/` | 62 个探针/分析/绘图脚本 |
 | `results/raw/` | 冻结的测量文件（JSON）与三份探针报告 |
-| `results/tables/` | 论文与补充材料引用的 60 张读数表（Markdown） |
-| `figures/` | 论文 4 张图 |
+| `results/tables/` | 论文与补充材料引用的 62 张读数表（Markdown）+ `channel_scan.json` |
+| `figures/` | 论文 5 张图（矢量 PDF + PNG） |
 | `table_index.md` / `config_ledger.md` / `bib_verification.md` | 表号索引、超参台账、书目核验 |
-| `SHA256SUMS.txt` | 166 个文件的哈希，`sha256sum -c` 可自检 |
+| `SHA256SUMS.txt` | 178 个文件的哈希，`sha256sum -c` 可自检 |
 | `README.md` / `DATA.md` / `LICENSE` / `.zenodo.json` | 说明、数据集来源、MIT 许可、Zenodo 元数据 |
 
-**尚未发布**：没有 GitHub URL，也没有 Zenodo DOI。论文里因此不写 "a reader can check"，
-改写 "available from the corresponding author on request ... the hashes let a reader who
-obtains it check"。一旦拿到 URL/DOI，改这一句并重编即可。
+**已发布（2026-12-07）**：公开镜像 `github.com/shikeaidemuyiya/duet-channel-mask-audit`，
+Zenodo concept DOI `10.5281/zenodo.24920973`（永远指向最新版）。Code availability 直接引这两处，
+`SHA256SUMS.txt` 让拿到副本的人逐字节核对。
 
